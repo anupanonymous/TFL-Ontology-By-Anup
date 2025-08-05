@@ -48,7 +48,7 @@ TFL-Ontology-by-Anup/
  │   └─ anupTFL LONDON assignment.properties
  │
  ├─ docs/
- │   └─ screenshots/                      # (Optional) Protégé ontology screenshots
+ │   └─ screenshots/                      
  │
  ├─ README.md
  └─ .gitignore
