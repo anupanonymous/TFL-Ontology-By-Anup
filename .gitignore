@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp / Backup
+*.bak
+*.tmp
+
+# Protégé cache
+workspace/
+*.log

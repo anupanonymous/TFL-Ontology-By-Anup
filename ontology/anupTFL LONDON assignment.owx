@@ -1,0 +1,625 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT">
+    <Prefix name="" IRI="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <Literal xml:lang="en">This is an ontology about standardized tourism system on tourist attractions and activities</Literal>
+    </Annotation>
+    <Declaration>
+        <Class IRI="#Geographical_Features"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Modes_of_Transportation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Operational_Concepts"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Public"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMET#Review"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMET#Transport_for_London"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Busses"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Customer_Service"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Emirates_Air_Line"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Fares"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Foreign"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Local"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Payment_Methods"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":River_Services"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Routes"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Stations"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Stops"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Timetables"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Trains"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI=":Zones"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Black_Cabs_&amp;_Private_Taxis"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#Has"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#Manages"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#Participates"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#Visits"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#ID"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#description"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#image"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#name"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#price"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#rating"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Black_Cabs"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Contactless_Cards"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DLR"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Double_Deckers"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Emirates_Cable_Car"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Incident_Trouble_Shooting"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#London_Cruises"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#London_Zones"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Off_Peak_Hours"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Overground"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Oyster_Card"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Peak_Hours"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Private_Hiring_Cars"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Refunds"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Road_Maps"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Single_Decker"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Stations_for_Busses"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Thefts_report"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Train_Stations_and_Platforms"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Ubers"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Underground"/>
+    </Declaration>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Busses"/>
+        <Class IRI="#Modes_of_Transportation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Customer_Service"/>
+        <Class IRI="#Operational_Concepts"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Emirates_Air_Line"/>
+        <Class IRI="#Modes_of_Transportation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Fares"/>
+        <Class IRI="#Operational_Concepts"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Foreign"/>
+        <Class IRI="#Public"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Local"/>
+        <Class IRI="#Public"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Payment_Methods"/>
+        <Class IRI="#Operational_Concepts"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":River_Services"/>
+        <Class IRI="#Modes_of_Transportation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Routes"/>
+        <Class IRI="#Geographical_Features"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Stations"/>
+        <Class IRI="#Geographical_Features"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Stops"/>
+        <Class IRI="#Geographical_Features"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Timetables"/>
+        <Class IRI="#Operational_Concepts"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Trains"/>
+        <Class IRI="#Modes_of_Transportation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI=":Zones"/>
+        <Class IRI="#Geographical_Features"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Black_Cabs_&amp;_Private_Taxis"/>
+        <Class IRI="#Modes_of_Transportation"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Black_Cabs_&amp;_Private_Taxis"/>
+        <NamedIndividual IRI="#Black_Cabs"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Payment_Methods"/>
+        <NamedIndividual IRI="#Contactless_Cards"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Trains"/>
+        <NamedIndividual IRI="#DLR"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Busses"/>
+        <NamedIndividual IRI="#Double_Deckers"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Emirates_Air_Line"/>
+        <NamedIndividual IRI="#Emirates_Cable_Car"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Customer_Service"/>
+        <NamedIndividual IRI="#Incident_Trouble_Shooting"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":River_Services"/>
+        <NamedIndividual IRI="#London_Cruises"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Zones"/>
+        <NamedIndividual IRI="#London_Zones"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Fares"/>
+        <NamedIndividual IRI="#Off_Peak_Hours"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Timetables"/>
+        <NamedIndividual IRI="#Off_Peak_Hours"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Trains"/>
+        <NamedIndividual IRI="#Overground"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Payment_Methods"/>
+        <NamedIndividual IRI="#Oyster_Card"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Fares"/>
+        <NamedIndividual IRI="#Peak_Hours"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Timetables"/>
+        <NamedIndividual IRI="#Peak_Hours"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Black_Cabs_&amp;_Private_Taxis"/>
+        <NamedIndividual IRI="#Private_Hiring_Cars"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Customer_Service"/>
+        <NamedIndividual IRI="#Refunds"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Routes"/>
+        <NamedIndividual IRI="#Road_Maps"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Busses"/>
+        <NamedIndividual IRI="#Single_Decker"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Stops"/>
+        <NamedIndividual IRI="#Stations_for_Busses"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Customer_Service"/>
+        <NamedIndividual IRI="#Thefts_report"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Stations"/>
+        <NamedIndividual IRI="#Train_Stations_and_Platforms"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Black_Cabs_&amp;_Private_Taxis"/>
+        <NamedIndividual IRI="#Ubers"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class abbreviatedIRI=":Trains"/>
+        <NamedIndividual IRI="#Underground"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#name"/>
+        <NamedIndividual IRI="#Black_Cabs"/>
+        <Literal>Black Cab London</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ID"/>
+        <NamedIndividual IRI="#Contactless_Cards"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#Contactless_Cards"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#name"/>
+        <NamedIndividual IRI="#DLR"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#name"/>
+        <NamedIndividual IRI="#Double_Deckers"/>
+        <Literal>Two Storey Bus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#name"/>
+        <NamedIndividual IRI="#Emirates_Cable_Car"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ID"/>
+        <NamedIndividual IRI="#Incident_Trouble_Shooting"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#Incident_Trouble_Shooting"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#name"/>
+        <NamedIndividual IRI="#Incident_Trouble_Shooting"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#name"/>
+        <NamedIndividual IRI="#London_Cruises"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#image"/>
+        <NamedIndividual IRI="#London_Zones"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#Off_Peak_Hours"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#name"/>
+        <NamedIndividual IRI="#Overground"/>
+        <Literal>Southeastern Railways
+Southwestern Railways
+Western Railways
+Northern Railways</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ID"/>
+        <NamedIndividual IRI="#Oyster_Card"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#Oyster_Card"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#Peak_Hours"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#name"/>
+        <NamedIndividual IRI="#Private_Hiring_Cars"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#image"/>
+        <NamedIndividual IRI="#Road_Maps"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#name"/>
+        <NamedIndividual IRI="#Single_Decker"/>
+        <Literal>Single Storey Bus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ID"/>
+        <NamedIndividual IRI="#Stations_for_Busses"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ID"/>
+        <NamedIndividual IRI="#Thefts_report"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#Thefts_report"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#name"/>
+        <NamedIndividual IRI="#Thefts_report"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#Train_Stations_and_Platforms"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#name"/>
+        <NamedIndividual IRI="#Train_Stations_and_Platforms"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#name"/>
+        <NamedIndividual IRI="#Ubers"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#name"/>
+        <NamedIndividual IRI="#Underground"/>
+        <Literal>Victoria
+Jubliee
+Central
+District
+Elizabeth Line</Literal>
+    </DataPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#Has"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#Has"/>
+        <Class IRI="#Modes_of_Transportation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#Manages"/>
+        <Class IRI="#Modes_of_Transportation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#Participates"/>
+        <Class IRI="#Public"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#Visits"/>
+        <Class IRI="#Public"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#Has"/>
+        <Class IRI="#Public"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#Manages"/>
+        <Class IRI="#Operational_Concepts"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#Participates"/>
+        <Class IRI="#Geographical_Features"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#Visits"/>
+        <Class IRI="#Modes_of_Transportation"/>
+    </ObjectPropertyRange>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#ID"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#description"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#rating"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <DataPropertyDomain>
+        <DataProperty IRI="#ID"/>
+        <Class IRI="#Public"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#description"/>
+        <Class IRI="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMET#Transport_for_London"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#image"/>
+        <Class IRI="#Operational_Concepts"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#name"/>
+        <Class IRI="#Modes_of_Transportation"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#price"/>
+        <Class IRI="#Geographical_Features"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#rating"/>
+        <Class IRI="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMET#Review"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#ID"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#description"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#image"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#price"/>
+        <Datatype abbreviatedIRI="xsd:int"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#rating"/>
+        <Datatype abbreviatedIRI="xsd:int"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Geographical_Features</IRI>
+        <Literal>This is an event that the public mostly engage into</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Modes_of_Transportation</IRI>
+        <Literal xml:lang="en">This is the type of means of transportation that public uses</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Operational_Concepts</IRI>
+        <Literal>This is the various management process used by TFL</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Public</IRI>
+        <Literal xml:lang="en">These are the people who uses TFL</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#description</IRI>
+        <Literal xml:lang="en">A DESCRIPTION FOR A PARTICULAR DATA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#image</IRI>
+        <Literal xml:lang="en">This is the image of Maps</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#name</IRI>
+        <Literal xml:lang="en">This is the name particular data</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#price</IRI>
+        <Literal xml:lang="en">This is the price of a transport fare</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#rating</IRI>
+        <Literal xml:lang="en">This is the rating of a review</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMET#Review</IRI>
+        <Literal>This is the review section where public can submit their feedback and reports</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMET#Transport_for_London</IRI>
+        <Literal>This the whole system of transport for london,</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.25.2023-02-15T19:15:49Z) https://github.com/owlcs/owlapi -->
+

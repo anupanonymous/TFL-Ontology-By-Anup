@@ -1,0 +1,533 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#"
+     xml:base="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:anupTFLASSIGNMENT="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT">
+        <rdfs:comment xml:lang="en">This is an ontology about standardized tourism system on tourist attractions and activities</rdfs:comment>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Has -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Has">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Modes_of_Transportation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Public"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Manages -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Manages">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Modes_of_Transportation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Operational_Concepts"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Participates -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Participates">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Public"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Geographical_Features"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Visits -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Visits">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Public"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Modes_of_Transportation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#ID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#ID">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Public"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#description -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#description">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMET#Transport_for_London"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">A DESCRIPTION FOR A PARTICULAR DATA</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#image -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#image">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Operational_Concepts"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">This is the image of Maps</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#name -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#name">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Modes_of_Transportation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">This is the name particular data</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#price -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#price">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Geographical_Features"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:comment xml:lang="en">This is the price of a transport fare</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#rating -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#rating">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMET#Review"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:comment xml:lang="en">This is the rating of a review</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Geographical_Features -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Geographical_Features">
+        <rdfs:comment>This is an event that the public mostly engage into</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Modes_of_Transportation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Modes_of_Transportation">
+        <rdfs:comment xml:lang="en">This is the type of means of transportation that public uses</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Operational_Concepts -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Operational_Concepts">
+        <rdfs:comment>This is the various management process used by TFL</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Public -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Public">
+        <rdfs:comment xml:lang="en">These are the people who uses TFL</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMET#Review -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMET#Review">
+        <rdfs:comment>This is the review section where public can submit their feedback and reports</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMET#Transport_for_London -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMET#Transport_for_London">
+        <rdfs:comment>This the whole system of transport for london,</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Busses -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Busses">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Modes_of_Transportation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Customer_Service -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Customer_Service">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Operational_Concepts"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Emirates_Air_Line -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Emirates_Air_Line">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Modes_of_Transportation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Fares -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Fares">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Operational_Concepts"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Foreign -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Foreign">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Public"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Local -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Local">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Public"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Payment_Methods -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Payment_Methods">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Operational_Concepts"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#River_Services -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#River_Services">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Modes_of_Transportation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Routes -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Routes">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Geographical_Features"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Stations -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Stations">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Geographical_Features"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Stops -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Stops">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Geographical_Features"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Timetables -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Timetables">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Operational_Concepts"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Trains -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Trains">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Modes_of_Transportation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Zones -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Zones">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Geographical_Features"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Black_Cabs_&amp;_Private_Taxis -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Black_Cabs_&amp;_Private_Taxis">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Modes_of_Transportation"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Black_Cabs -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Black_Cabs">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Black_Cabs_&amp;_Private_Taxis"/>
+        <anupTFLASSIGNMENT:name>Black Cab London</anupTFLASSIGNMENT:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Contactless_Cards -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Contactless_Cards">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Payment_Methods"/>
+        <anupTFLASSIGNMENT:ID></anupTFLASSIGNMENT:ID>
+        <anupTFLASSIGNMENT:description></anupTFLASSIGNMENT:description>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#DLR -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#DLR">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Trains"/>
+        <anupTFLASSIGNMENT:name></anupTFLASSIGNMENT:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Double_Deckers -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Double_Deckers">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Busses"/>
+        <anupTFLASSIGNMENT:name>Two Storey Bus</anupTFLASSIGNMENT:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Emirates_Cable_Car -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Emirates_Cable_Car">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Emirates_Air_Line"/>
+        <anupTFLASSIGNMENT:name></anupTFLASSIGNMENT:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Incident_Trouble_Shooting -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Incident_Trouble_Shooting">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Customer_Service"/>
+        <anupTFLASSIGNMENT:ID></anupTFLASSIGNMENT:ID>
+        <anupTFLASSIGNMENT:description></anupTFLASSIGNMENT:description>
+        <anupTFLASSIGNMENT:name></anupTFLASSIGNMENT:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#London_Cruises -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#London_Cruises">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#River_Services"/>
+        <anupTFLASSIGNMENT:name></anupTFLASSIGNMENT:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#London_Zones -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#London_Zones">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Zones"/>
+        <anupTFLASSIGNMENT:image></anupTFLASSIGNMENT:image>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Off_Peak_Hours -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Off_Peak_Hours">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Fares"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Timetables"/>
+        <anupTFLASSIGNMENT:description></anupTFLASSIGNMENT:description>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Overground -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Overground">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Trains"/>
+        <anupTFLASSIGNMENT:name>Southeastern Railways
+Southwestern Railways
+Western Railways
+Northern Railways</anupTFLASSIGNMENT:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Oyster_Card -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Oyster_Card">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Payment_Methods"/>
+        <anupTFLASSIGNMENT:ID></anupTFLASSIGNMENT:ID>
+        <anupTFLASSIGNMENT:description></anupTFLASSIGNMENT:description>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Peak_Hours -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Peak_Hours">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Fares"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Timetables"/>
+        <anupTFLASSIGNMENT:description></anupTFLASSIGNMENT:description>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Private_Hiring_Cars -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Private_Hiring_Cars">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Black_Cabs_&amp;_Private_Taxis"/>
+        <anupTFLASSIGNMENT:name></anupTFLASSIGNMENT:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Refunds -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Refunds">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Customer_Service"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Road_Maps -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Road_Maps">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Routes"/>
+        <anupTFLASSIGNMENT:image></anupTFLASSIGNMENT:image>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Single_Decker -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Single_Decker">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Busses"/>
+        <anupTFLASSIGNMENT:name>Single Storey Bus</anupTFLASSIGNMENT:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Stations_for_Busses -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Stations_for_Busses">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Stops"/>
+        <anupTFLASSIGNMENT:ID></anupTFLASSIGNMENT:ID>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Thefts_report -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Thefts_report">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Customer_Service"/>
+        <anupTFLASSIGNMENT:ID></anupTFLASSIGNMENT:ID>
+        <anupTFLASSIGNMENT:description></anupTFLASSIGNMENT:description>
+        <anupTFLASSIGNMENT:name></anupTFLASSIGNMENT:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Train_Stations_and_Platforms -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Train_Stations_and_Platforms">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Stations"/>
+        <anupTFLASSIGNMENT:description></anupTFLASSIGNMENT:description>
+        <anupTFLASSIGNMENT:name></anupTFLASSIGNMENT:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Ubers -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Ubers">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Black_Cabs_&amp;_Private_Taxis"/>
+        <anupTFLASSIGNMENT:name></anupTFLASSIGNMENT:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Underground -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/lawrence/ontologies/2023/2/anupTFLASSIGNMENT#Underground">
+        <rdf:type rdf:resource="http://www.semanticweb.org/lawrence/ontologies/2023/2/tourism#Trains"/>
+        <anupTFLASSIGNMENT:name>Victoria
+Jubliee
+Central
+District
+Elizabeth Line</anupTFLASSIGNMENT:name>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.25.2023-02-15T19:15:49Z) https://github.com/owlcs/owlapi -->
+
